@@ -1,0 +1,1 @@
+Mediante un dashboard interactivo, cualquier persona puede analizar de forma sencilla los datos de las agencias públicas de empleo en Colombia. La herramienta permite personalizar los análisis con solo elegir los parámetros a evaluar.
